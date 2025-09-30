@@ -1,0 +1,22 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Godot-QuitButton"
+config/description="Adds a single configurable label used for displaying the date and time."
+config/version="1.0.0.0"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/icon="uid://duhesttf62wdu"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
